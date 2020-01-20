@@ -12,4 +12,4 @@ GOOD LUCK!
 
 **ISSUES:**
 
-* We have a problem in the manual section , When starting the manual mode , a bug occurs when trying to place the robot on the node we want in the graph , we have tried to fix it , but we have ran out of time .
+* We have a problem in the manual section , When starting the manual mode , a bug occurs when trying to place the robot on the node we want in the graph , we have tried to fix it , but we ran out of time .
